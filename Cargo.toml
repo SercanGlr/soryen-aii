@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["contracts/soryen_escrow"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/SercanGlr/soryen-ai"
+
+[profile.release]
+overflow-checks = true

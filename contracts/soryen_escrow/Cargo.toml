@@ -1,0 +1,18 @@
+[package]
+name = "soryen_escrow"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = "26.0.0"
+
+[dev-dependencies]
+soroban-sdk = { version = "26.0.0", features = ["testutils"] }
+
+[features]
+default = []
+testutils = ["soroban-sdk/testutils"]

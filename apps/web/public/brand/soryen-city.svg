@@ -1,0 +1,18 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bright futuristic city marketplace scene">
+  <rect width="1200" height="520" fill="#D9F3FF"/>
+  <path d="M0 352h1200v168H0V352Z" fill="#F8FAF6"/>
+  <path d="M65 215h90v142H65V215Zm130-70h110v212H195V145Zm150 112h86v100h-86V257Zm125-166h135v266H470V91Zm180 98h98v168h-98V189Zm137-55h125v223H787V134Zm170 105h90v118h-90V239Z" fill="#FFFFFF"/>
+  <path d="M81 237h16m18 0h16M214 170h20m28 0h20m-68 34h20m28 0h20m208-88h24m35 0h24m-83 43h24m35 0h24m231 0h24m35 0h24m-83 43h24m35 0h24" stroke="#6AAFA2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M100 383c130-68 268-74 415-18 121 47 234 57 342 7 116-54 229-45 343 18v130H0V426c31-17 64-31 100-43Z" fill="#B8F2DC"/>
+  <path d="M0 435c145-56 296-50 455 18 139 59 291 49 456-29 106-50 203-43 289 18v78H0v-85Z" fill="#FF8468" opacity=".82"/>
+  <circle cx="1065" cy="95" r="48" fill="#F4C95D"/>
+  <path d="M176 397h142l-16 40H192l-16-40Z" fill="#17202A"/>
+  <rect x="190" y="282" width="112" height="104" rx="28" fill="#FFFFFF" stroke="#17202A" stroke-width="10"/>
+  <circle cx="225" cy="331" r="9" fill="#17202A"/>
+  <circle cx="267" cy="331" r="9" fill="#17202A"/>
+  <path d="M226 356c11 9 31 9 42 0" stroke="#17202A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M302 334h42c10 0 18 8 18 18s-8 18-18 18h-42v-36Z" fill="#F4C95D" stroke="#17202A" stroke-width="10"/>
+  <path d="M156 374h38" stroke="#17202A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="196" cy="448" r="14" fill="#17202A"/>
+  <circle cx="303" cy="448" r="14" fill="#17202A"/>
+</svg>

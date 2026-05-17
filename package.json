@@ -1,0 +1,19 @@
+{
+  "name": "soryen-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Soryen AI — Stellar Soroban escrow marketplace with an agent-facing MCP server.",
+  "packageManager": "pnpm@10.30.3",
+  "scripts": {
+    "dev": "pnpm --filter @soryen/contract-client build && pnpm --filter @soryen/web dev",
+    "build": "pnpm --filter @soryen/contract-client build && pnpm --filter @soryen/mcp build && pnpm --filter @soryen/web build",
+    "typecheck": "pnpm --filter @soryen/contract-client build && pnpm --filter @soryen/mcp typecheck && pnpm --filter @soryen/web typecheck",
+    "test": "pnpm test:contract && pnpm --filter @soryen/mcp test",
+    "test:contract": "cargo test --manifest-path contracts/soryen_escrow/Cargo.toml",
+    "contract:build": "stellar contract build --manifest-path contracts/soryen_escrow/Cargo.toml",
+    "deploy:testnet": "bash scripts/deploy-testnet.sh"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
